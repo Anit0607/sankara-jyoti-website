@@ -1,0 +1,10 @@
+# Editor / tooling
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Node (not used by the site, but just in case)
+node_modules/
+package-lock.json
+package.json
